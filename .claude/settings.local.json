@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -Command \"Get-ChildItem -Path C:\\\\ -Filter 'flutter.bat' -Recurse -ErrorAction SilentlyContinue -Depth 5 | Select-Object -First 5 FullName\" 2>&1)",
+      "Bash(git credential:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
